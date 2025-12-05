@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <!--header-->
+ <header class="header">
+
+    <nav class="nav-top">
+        <div class="nav">
+            <a class="site-logo" href="#">
+                Travel
+            </a>
+            
+              <div >
+                 <ul class="nav-menu" id="mainMenu">
+                    <li>
+                        <a  href="#accueil">Accueil</a>
+                    </li>
+                    <li>
+                        <a  href="#apropos">À Propos</a>
+                    </li>
+                    <li>
+                        <a href="#destinations">Destinations</a>
+                    </li>
+                    <li>
+                        <a href="#services">Services</a>
+                    </li>
+                    <li>
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+                <div class="burger" onclick="toggleMenu()">
+                             <span></span>
+                            <span></span>
+                            <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+    <!-- Section Accueil -->
+    <section id="accueil" class="home">
+        <div class="home-content">
+            <h1 >Explorez le Monde</h1>
+            <p class="lead">Découvrez des destinations incroyables du Maroc à l'Asie</p>
+          
+            <a href="#destinations" class="home-btn">Commencer l'Aventure</a>
+        </div>
+    </section>
+
+    <!-- Section À Propos -->
+   <section id="a-propos" class="about">
+    <h1 class="section-title">À propos</h1>
+    <div class="about-content">
+      <div class="about-image">
+        <img src="img2.jpg">
+      </div>
+    <div class="about-text">
+        <h3>Nous voyageons pour d'autres états, d'autres vies, d'autres, ames.</h3>
+        <p>Le voyage présente de nombreux avantages. Il permet de découvrir de nouvelles cultures,
+             de rencontrer des personnes différentes et d'ouvrir son esprit. En changeant d'environnement,
+              on apprend à s'adapter, à devenir plus autonome et à mieux se connaître soi-même.
+               Voyager aide aussi à se détendre et à oublier la routine du quotidien.
+                Grâce à ces expériences, on revient souvent plus 
+            riche en connaissances et avec un regard plus large sur le monde</p>
+           
+      </div>
+    </div>
+   </section>
+    <!-- Section Destinations -->
+    <section id="destinations" class="destinations-section">
+        <div class=" destination-container">
+            <h2 class="section-title ">Destinations </h2>
+            <p class="section-subtitle ">Des expériences uniques à travers le monde</p>
+            <div class="destination-grid">
+                <!-- Marrakech -->
+                    <div class="destination-card">
+                        <div class="card-image">
+                            <img src="image2.png" alt="Marrakech">                           
+                         </div>
+                        <div class="card-content">
+                            <h3>Marrakech, Maroc</h3>
+                            <p class="card-description">La ville rouge aux mille et une nuits,
+                                 entre souks animés, places vibrantes et palais somptueux.</p>
+                            <div class="highlights">
+                                <ul>
+                                   <li>   Cuisine locale</li>
+                                     <li>   Sites historiques</li>
+                                       <li>   Souks traditionnels</li>
+                                     </ul>
+                                 </div>
+                                    <div class="card-info">                                                            
+                                     <p>Si tu es à Marrakech et que tu cherches une petite sortie populaire et agréable,
+                                           tu peux visiter La Menara, un jardin historique et emblématique ave
+                                       son grand bassin et une vue magnifique sur l'Atlas, parfait pour 
+                                       une promenade tranquille et des photos au coucher du soleil, 
+                                           puis continuer vers Setti Fatma dans la vallée de l'Ourika,
+                                         un lieu naturel très apprécié pour ses cascades, ses sentiers et son ambiance fraîche,
+                                             idéal pour se détendre et profiter d'un paysage authentique.</p>           
+                                     </div>                      
+                               
+                                <a href="#" class="card-button">Découvrir</a>
+                                  </div>     
+                            </div>
+                        </div>
+                    </div>
+                    
+                  <div class="destinations-grid">
+                <!-- Paris -->
+                    <div class="destination-card">
+                        <div class="card-image">
+                            <img src="paris.jpg" alt="Paris">
+                              </div>
+                               <div class="card-content">
+                                <h3>Paris, France</h3>
+                           
+                                 </div>
+                                  <p class="card-description">La ville de l'amour et des lumières,
+                                    avec sa tour Eiffel emblématique et ses cafés charmants.</p>
+                                     <div class="highlights">
+                                      <ul>
+                                         <li>Louvre</li> 
+                                        <li>Romantique</li>
+                                        <li> Musées</li> 
+                                      </ul> 
+                                  </div>
+                                <div class="card-info">
+                                    <p> Si tu es à Paris et que tu veux une petite sortie sympa, 
+                                     commence par le Jardin du Luxembourg, parfait pour marcher un peu e
+                                     t profiter d’un cadre calme. Puis monte à Montmartre, avec ses ruelles,
+                                   sa belle vue sur la ville et son ambiance artistique, idéal pour une balade agréable.</p>
+                                 </div>
+                               <a href="#" class="card-button">Découvrir</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                  <div class="destinations-grid">
+                <!-- Russian -->
+                    <div class="destination-card">
+                        <div class="card-image">
+                            <img src="moscou.jpg" alt="moscou">                            
+                           </div>
+                             <div class="card-content">
+                               <h3>Moscko, Russian</h3>
+                                 <p class="card-description">Capitale historique aux dômes colorés</p>
+                                 
+                                     <div class="highlights">
+                                      <lu> 
+                                          <li>Culture</li>
+                                          <li>Place Rouge</li> 
+                                        <li>Kremlin</li>  
+                                     </lu>
+                                </div>
+                             <div class="card-info">
+                                 <p>Si tu es en Russie et que tu veux faire une petite sortie sympa,
+                                tu peux commencer par visiter la Perspective Nevski à Saint-Pétersbourg,
+                                une grande avenue vivante avec de beaux bâtiments et une ambiance animée.
+                                 Ensuite, tu peux continuer vers le Canal Griboïedov, un endroit calme et charmant,
+                                parfait pour une promenade le long de l’eau et pour profiter de la beauté unique
+                                 de la ville.</p>
+                              </div>
+                           
+                         <a href="#" class="card-button">Découvrir</a>                            
+                      </div>
+                  </div>
+              </div>
+         </div>
+         
+     <div class="destinations-grid"></div>      
+     <!-- Italie -->
+ <div class="destination-card">
+      <div class="card-image">
+       <img src="rome.jpg" alt="Italie">
+          </div>
+            <div class="card-content">
+                <h3>Rome, Italie</h3>        
+                 <p class="card-description">La ville éternelle, berceau de la civilisation romaine et
+                     de l'art renaissance.</p>
+                        <div class="highlights">
+                           <ul>
+                                <li>Histoire</li> 
+                               <li>Gastronomie</li> 
+                               <li>  Photos</li>
+                            </ul>                            
+                        <div class="card-info">  
+                         <p> Si tu es à Rome et que tu veux faire une petite sortie sympa,
+                               commence par une balade au Colisée, un lieu historique impressionnant où 
+                               tu peux ressentir toute l’âme de la ville. Ensuite, continue vers la Fontaine 
+                               de Trevi, un endroit charmant et animé, parfait pour profiter de l’ambiance
+                                romaine et prendre de belles photos tout en dégustant une bonne glace italienne.</p>
+                                 </div> 
+                                </div>
+                                <a href="#" class="card-button">Découvrir</a>
+                            </div>
+                        </div> 
+
+             <div class="destinations-grid"> 
+   <!-- Madrid -->
+  
+ <div class="destination-card">
+     <div class="card-image">
+         <img src="https://images.unsplash.com/photo-1543785734-4b6e564642f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80" alt="Madrid">
+              </div>
+                 <div class="card-content">
+                     <h3>Madrid, Espagne</h3>
+                         <div class="rating">                                                         
+                            </div>
+                               <p class="card-description">Capitale vibrante aux musées prestigieux, vie nocturne animée et culture flamenco.</p>
+                                 <div class="highlights">
+                                 <ul>
+                                     <li> Culture</li>
+                                    <li> Flamenco</li>
+                                   <li> Football</li>  
+                             </ul>
+                         </div>
+                     <div class="card-info">
+                         <p> Si tu es à Madrid et que tu veux faire une petite sortie sympa,
+                             tu peux commencer par une promenade au Parc du Retiro, un endroit
+                              calme et magnifique avec son grand lac et ses allées idéales pour se détendre. 
+                              Ensuite, continue vers la Plaza Mayor, une place historique animée où tu peux profiter
+                               de l’ambiance madrilène, prendre un café en terrasse et découvrir le charme authentique 
+                               de la ville.</p>
+                            </div>
+                          
+                                <a href="#" class="card-button">Découvrir</a>
+                           
+                        </div>
+                    </div>
+                </div>
+           <div class="destinations-grid">
+                <!-- los-angles -->
+                         
+                    <div class="destination-card">
+                        <div class="card-image">
+                          <img src="los-angeles.jpg" alt="Los Angeles">
+                            </div>
+                             <div class="card-content">
+                              <h3 >Los Angeles, USA</h3>
+                               <p class="card-description">La ville des stars et du cinéma</p>
+                             
+                            
+                              <div class="highlights">
+                                <ul> 
+                                    <li> Hollywood</li>
+                                   <li> Plages </li>
+                                    <li> Cinéma</li>  
+                                </ul>
+                              </div>
+                             
+                                <p>
+                                Si tu es à Los Angeles et que tu veux faire une petite sortie sympa,
+                                 commence par une balade à Santa Monica, avec sa plage, sa jetée et
+                                  son ambiance détendue, parfaite pour profiter du soleil. Ensuite,
+                                   continue vers le Griffith Observatory, un endroit incontournable avec
+                                    une vue panoramique sur toute la ville et le fameux Hollywood Sign,
+                                 idéal pour une promenade agréable et quelques photos mémorables.
+                            </p>
+                         </div>
+                            <a href="#" class="card-button">Découvrir</a>
+                   </div>
+                </div>
+            </div>
+        </div>
+        
+    </section>
+
+    <!-- Section Services -->
+    <section id="services" class="services-section">
+        <div class=" services-container">
+            <h2 class="section-title ">Nos Services</h2>
+            <p class="section-subtitle ">Nous prenons soin de chaque détail de votre voyage</p>
+            
+            <div class="servier-grid">
+                <!--service1-->
+                <div class="services-card">
+                    <div class="service-icon">
+                     
+                        <h4>Hébergement Premium</h4>
+                        <p>Hôtels 4-5 étoiles et riads authentiques soigneusement sélectionnés</p>
+                    </div>
+                </div>
+                  <!--service2-->
+                <div class="services-card">
+                    <div class="service-icon">
+            
+                        <h4>Expériences Culinaires</h4>
+                        <p>Découvrez la cuisine locale avec nos restaurants partenaires</p>
+                    </div>
+                </div>
+                    <!--service3-->
+                <div class="services-card">
+                    <div class="service-icon">
+                 
+                        <h4>Guides Francophones</h4>
+                        <p>Visites guidées avec des experts locaux francophones</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact-section">
+        <div class="contact-container">
+            <h2 class="section-title ">Contactez-Nous</h2>
+         
+                    <form class="contact-form">
+                        <div class="contact-row">
+                            
+                                <div class="form-group">
+                                    <input type="text" class="form-control" placeholder="Votre nom" required>
+                                </div>
+                            
+                        
+                                <div class="form-group">
+                                    <input type="email" class="form-control" placeholder="Votre email" required>
+                                </div>
+                            </div>
+                        
+                        <div class="form-group">
+                            <select class="form-control" required>
+                                <option value="">Destination préférée</option>
+                                <option value="marrakech">Marrakech, Maroc</option>
+                                <option value="paris">Paris, France</option>
+                                <option value="moscou">moscou, Russian</option>
+                                <option value="rome">Rome, Italie</option>
+                                <option value="madrid">Madrid, Espagne</option>
+                                <option value="los-angeles">los-angeles, USA</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" rows="5" placeholder="Votre message" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Envoyer le message</button>
+                    </form>
+                
+            
+            
+                   
+
+        </div>
+        
+    
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-contant">
+                <div class="footer-section">
+                    <h5>Travel</h5>
+                    <p>Votre compagnon de voyage de confiance depuis 2010. Spécialistes
+                         des destinations marocaines et internationales.</p>
+               
+                </div>
+                <div class="footer-section">
+                    <h5>Destinations Populaires</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Marrakech, Maroc</a></li>
+                        <li><a href="#">Paris, France</a></li>
+                        <li><a href="#">Moscko,Russian</a></li>
+                        <li><a href="#">Rome, Italie</a></li>
+                        <li><a href="#">Madrid, Espagne</a></li>
+                        <li><a href="#">Istanbul, Turquie</a></li>
+                    </ul>
+                    </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom text-center">
+                <p>&copy; 2024 Travel. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+    <script>
+function toggleMenu() {
+    document.getElementById('mainMenu').classList.toggle('active');
+}
+</script>
+
+
+</body>
+</html>
